@@ -9,6 +9,11 @@ A workable web app that displays poll questions and allows visitors to select a 
 5. Every poll has a publication date (start date) and is only visible on or after that date.
 6. The poll questions and responses are saved in a database.
 7. The administrator has the ability to add or modify poll questions and choices.
+8. Each question has end date of the vote time.
+9. Each question has a default published date.
+10. Column that tell you that the question is publish yet or not.
+11. Column that tell you that the question can still vote or not.
+12. Unit test for the application
 
 ## Milestone
 1. Application displays a list of active polls and allows voting on each poll.
