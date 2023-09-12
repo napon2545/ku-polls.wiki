@@ -18,6 +18,9 @@ A workable web app that displays poll questions and allows visitors to select a 
 ## Milestone
 1. Application displays a list of active polls and allows voting on each poll.
 2. The application displays the total number of "votes" for each choice in a poll. The outcomes are persistent across restarts.
+3. Application displays end date, vote status and publish status.
+4. Application have an automatic unit test.
 
 ## Tasks
-All tasks were recorded on the [Project Board for Iteration 1](https://github.com/users/Savetang19/projects/2/views/2).
+All tasks were recorded on the [Project Board for Iteration 1](https://github.com/users/napon2545/projects/1)
+[Project Board for Iteration 2](https://github.com/users/napon2545/projects/2/views/1).
