@@ -22,5 +22,5 @@ A workable web app that displays poll questions and allows visitors to select a 
 4. Application have an automatic unit test.
 
 ## Tasks
-All tasks were recorded on the [Project Board for Iteration 1](https://github.com/users/napon2545/projects/1)
+All tasks were recorded on the [Project Board for Iteration 1](https://github.com/users/napon2545/projects/1) and
 [Project Board for Iteration 2](https://github.com/users/napon2545/projects/2/views/1).
