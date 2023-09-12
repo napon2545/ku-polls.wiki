@@ -9,7 +9,7 @@ An app that can show end date and publish status of each question which have an 
 5. Unit test for the application
 
 ## Milestone
-1. Application displays new attribute and methods.
+1. Application displays end date, vote status and publish status.
 2. Application have an automatic unit test.
 
 ## Tasks
