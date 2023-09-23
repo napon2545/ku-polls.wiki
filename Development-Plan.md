@@ -14,6 +14,14 @@ A workable web app that displays poll questions and allows visitors to select a 
 10. Column that tell you that the question is publish yet or not.
 11. Column that tell you that the question can still vote or not.
 12. Unit test for the application
+13. A visitor must authenticate (login) in order to submit a vote or change his vote(s).
+14. An authenticated user gets only 1 vote per poll.
+15. A user can change his vote on a poll during the voting period and his new vote replaces his old vote.
+16. If a user selects a poll he already voted on, the list of choices shows which choice he/she previously selected. For example, a radio button is selected for his previous choice.
+17. When a user submits a vote there is visual confirmation of his vote, such as a message on the results page “Your vote for xxxx has been saved”.
+18. A visitor can login and logout.
+19. A link for “Login” or “Logout” is shown on most or all web pages.
+
 
 ## Milestone
 1. Application displays a list of active polls and allows voting on each poll.
