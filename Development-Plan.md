@@ -28,7 +28,12 @@ A workable web app that displays poll questions and allows visitors to select a 
 2. The application displays the total number of "votes" for each choice in a poll. The outcomes are persistent across restarts.
 3. Application displays end date, vote status and publish status.
 4. Application have an automatic unit test.
+5. Application have authentication system.
+6. User have only 1 vote.
+7. Login and Logout shown at all page
 
 ## Tasks
-All tasks were recorded on the [Project Board for Iteration 1](https://github.com/users/napon2545/projects/1) and
-[Project Board for Iteration 2](https://github.com/users/napon2545/projects/2/views/1).
+All tasks were recorded on  
+* [Project Board for Iteration 1](https://github.com/users/napon2545/projects/1)
+* [Project Board for Iteration 2](https://github.com/users/napon2545/projects/2)
+* [Project Board for Iteration 2](https://github.com/users/napon2545/projects/4)
