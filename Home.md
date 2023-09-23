@@ -7,4 +7,3 @@
 * [Iteration 2 Plan](https://github.com/napon2545/ku-polls/wiki/Iteration-2-Plan)
 * [Iteration 3 Plan](https://github.com/napon2545/ku-polls/wiki/Iteration-3-Plan)
 * [Iteration 4 Plan](https://github.com/napon2545/ku-polls/wiki/Iteration-4-Plan)
-* [Project Board](https://github.com/napon2545/ku-polls/wiki/)
