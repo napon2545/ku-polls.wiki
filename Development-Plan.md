@@ -21,6 +21,7 @@ A workable web app that displays poll questions and allows visitors to select a 
 17. When a user submits a vote there is visual confirmation of his vote, such as a message on the results page “Your vote for xxxx has been saved”.
 18. A visitor can login and logout.
 19. A link for “Login” or “Logout” is shown on most or all web pages.
+20. List of polls displays all published polls, not just newest polls. Polls are sorted by date, from newest to oldest.
 
 
 ## Milestone
@@ -31,9 +32,12 @@ A workable web app that displays poll questions and allows visitors to select a 
 5. Application have authentication system.
 6. User have only 1 vote.
 7. Login and Logout shown at all page
+8. Sort poll by date
+9. Create the installation guide for other users
 
 ## Tasks
 All tasks were recorded on  
 * [Project Board for Iteration 1](https://github.com/users/napon2545/projects/1)
 * [Project Board for Iteration 2](https://github.com/users/napon2545/projects/2)
-* [Project Board for Iteration 2](https://github.com/users/napon2545/projects/4)
+* [Project Board for Iteration 3](https://github.com/users/napon2545/projects/4)
+* [Project Board for Iteration 4](https://github.com/users/napon2545/projects/5)
